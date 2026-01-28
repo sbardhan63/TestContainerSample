@@ -1,7 +1,0 @@
-
-
-
-
-
-
-java -Dconfig.file=./src/main/resources/scraper.conf -cp "./target/kinetica-azure-log-scraper-1.0.0.jar:./lib/azure-loganalytics-1.0.0-beta.2.jar" com.kinetica.etl.pass.AzureLogScraper 12
